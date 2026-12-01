@@ -18,3 +18,23 @@ npm-debug.log*
 
 # System files
 .DS_Store
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Allow example env
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
