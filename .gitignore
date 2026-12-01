@@ -1,4 +1,20 @@
-.env
-.env*
-node_modules
+
+# Dependencies
 node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
